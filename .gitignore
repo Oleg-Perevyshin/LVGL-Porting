@@ -1,0 +1,9 @@
+/.vscode
+/.cache
+/build/
+/Docs/
+/components/.DS_Store
+/main/.DS_Store
+sdkconfig.old
+.DS_Store
+/managed_components
